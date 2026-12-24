@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Размер фото для Wildberries и Ozon 900×1200 онлайн — пакетная обрезка | ФайлБокс</title>
+  <meta name="description" content="Бесплатная пакетная подготовка фотографий для карточек Wildberries и Ozon: 900×1200 и 1200×1600 (3:4). Без регистрации, скачивание всех готовых фото одним ZIP-архивом.">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    window.FILEBOX_PRESET = {
+      tool: "resize",
+      resizeWidth: 900,
+      resizeHeight: 1200,
+      resizeMode: "cover",
+      resizeFormat: "image/jpeg",
+      resizeQuality: 92,
+      resizeBg: "#ffffff"
+    };
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">Ф</span>
+        <span>ФайлБокс</span>
+      </a>
+      <nav class="header-nav">
+        <a href="index.html">Все инструменты</a>
+        <a href="szhatie-foto-gosuslugi.html">Для Госуслуг</a>
+        <a href="skany-v-pdf.html">Сканы в PDF</a>
+        <a href="avito-watermark.html">Для Авито</a>
+      </nav>
+      <span class="privacy-badge">📦 Пакетно + ZIP</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <h1>Подготовка фото для Wildberries и Ozon (900×1200)</h1>
+        <p>Быстро подгоните все фотографии товара под формат <strong>3:4</strong> (900×1200 или 1200×1600 px) — с обрезкой краёв или вписыванием на белый фон.</p>
+      </section>
+
+      <div id="toolTabs" class="tool-tabs" role="tablist"></div>
+
+      <section class="workspace">
+        <div class="workspace-grid">
+          <aside id="controlsPanel" class="controls-panel"></aside>
+          <div>
+            <div id="dropzone" class="dropzone" role="button" tabindex="0">
+              <div class="dropzone-icon" aria-hidden="true">🛍️</div>
+              <p class="dropzone-title">Загрузите фото товаров (можно пачкой)</p>
+              <p class="dropzone-sub">Результат можно скачать сразу одним ZIP-архивом</p>
+              <input type="file" id="fileInput" accept="image/*" multiple hidden>
+            </div>
+            <div id="statusBanner" class="status-banner" role="status"></div>
+            <div id="actionBar" class="action-bar hidden"></div>
+            <div id="combinedPreview" class="preview-box hidden"></div>
+            <div id="fileList" class="file-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Какой режим выбрать для карточки товара</h2>
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3>«Заполнить и обрезать края»</h3>
+            <p>Лучше всего подходит для лайфстайл-фото и одежды — кадр заполняет всю карточку без белых полос по краям.</p>
+          </article>
+          <article class="feature-card">
+            <h3>«Вписать целиком (с полями)»</h3>
+            <p>Идеально для предметной съёмки на белом фоне: товар не обрежется, даже если исходное фото квадратное или горизонтальное.</p>
+          </article>
+          <article class="feature-card">
+            <h3>900×1200 или 1200×1600?</h3>
+            <p>Для быстрой загрузки достаточно 900×1200 px. Для товаров с мелкими деталями лучше выбрать пресет WB HD (1200×1600 px).</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 ФайлБокс</div>
+      <div class="footer-links">
+        <a href="index.html">Все инструменты</a>
+        <a href="szhatie-foto-gosuslugi.html">Госуслуги</a>
+        <a href="skany-v-pdf.html">Фото в PDF</a>
+        <a href="avito-watermark.html">Водяной знак</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/pdf.js"></script>
+  <script src="js/zip.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

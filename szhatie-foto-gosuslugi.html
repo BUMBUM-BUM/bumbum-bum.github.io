@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сжать фото для Госуслуг онлайн до 500 КБ — без загрузки на сервер | ФайлБокс</title>
+  <meta name="description" content="Бесплатно сожмите фото и сканы документов для Госуслуг до 500 КБ или 300 КБ в формате JPG. Файлы не отправляются на сервер — полная безопасность персональных данных.">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    window.FILEBOX_PRESET = {
+      tool: "compress",
+      compressFormat: "image/jpeg",
+      compressQuality: 80,
+      compressMaxWidth: 1600,
+      compressTargetKb: 500
+    };
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">Ф</span>
+        <span>ФайлБокс</span>
+      </a>
+      <nav class="header-nav">
+        <a href="index.html">Все инструменты</a>
+        <a href="foto-wb-ozon.html">Для WB / Ozon</a>
+        <a href="skany-v-pdf.html">Сканы в PDF</a>
+        <a href="avito-watermark.html">Для Авито</a>
+      </nav>
+      <span class="privacy-badge">🔒 Безопасно для сканов</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <h1>Сжать фото для Госуслуг до 500 КБ онлайн</h1>
+        <p>Преднастроенный режим для подачи заявлений: формат <strong>JPG</strong>, автоподбор качества под лимит <strong>500 КБ</strong>. Документы и фото остаются только на вашем устройстве.</p>
+      </section>
+
+      <div id="toolTabs" class="tool-tabs" role="tablist"></div>
+
+      <section class="workspace">
+        <div class="workspace-grid">
+          <aside id="controlsPanel" class="controls-panel"></aside>
+          <div>
+            <div id="dropzone" class="dropzone" role="button" tabindex="0">
+              <div class="dropzone-icon" aria-hidden="true">🪪</div>
+              <p class="dropzone-title">Выберите фото или скан документа</p>
+              <p class="dropzone-sub">Не отправляется в интернет • можно выбрать сразу несколько файлов</p>
+              <input type="file" id="fileInput" accept="image/*" multiple hidden>
+            </div>
+            <div id="statusBanner" class="status-banner" role="status"></div>
+            <div id="actionBar" class="action-bar hidden"></div>
+            <div id="combinedPreview" class="preview-box hidden"></div>
+            <div id="fileList" class="file-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Советы для загрузки документов</h2>
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3>Лимит размера</h3>
+            <p>Для большинства заявлений на Госуслугах и в банках подходят файлы JPG до 500 КБ или до 1 МБ. Если нужно меньше — переключите лимит на 300 КБ.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Читаемость текста</h3>
+            <p>Мы сначала снижаем качество мягко, и только если файл всё ещё слишком тяжёлый — пропорционально уменьшаем ширину, чтобы буквы оставались чёткими.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Нужен PDF вместо JPG?</h3>
+            <p>Переключитесь на вкладку <a href="skany-v-pdf.html">«Фото в PDF»</a>, чтобы объединить несколько страниц документа в один файл A4.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 ФайлБокс</div>
+      <div class="footer-links">
+        <a href="index.html">Все инструменты</a>
+        <a href="foto-wb-ozon.html">WB / Ozon</a>
+        <a href="skany-v-pdf.html">Фото в PDF</a>
+        <a href="avito-watermark.html">Водяной знак</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/pdf.js"></script>
+  <script src="js/zip.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

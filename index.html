@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ФайлБокс — бесплатная обработка фото и файлов онлайн без загрузки на сервер</title>
+  <meta name="description" content="Сжатие фото до нужного размера (Госуслуги), конвертер PNG/JPG/WebP, изменение размера для Wildberries и Ozon, сборка фото в PDF, водяной знак и склейка сканов на лист A4. Бесплатно, без регистрации и без отправки файлов на сервер.">
+  <meta name="keywords" content="сжать фото онлайн, конвертер изображений, фото в pdf онлайн, размер фото wildberries, водяной знак на фото, склеить сканы на а4">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "ФайлБокс",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "All",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "RUB"
+    },
+    "description": "Бесплатный набор браузерных утилит для сжатия, конвертации, обрезки фото, сборки PDF и склейки сканов без загрузки на сервер."
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">Ф</span>
+        <span>ФайлБокс</span>
+      </a>
+      <nav class="header-nav" aria-label="Популярные задачи">
+        <a href="szhatie-foto-gosuslugi.html">Для Госуслуг</a>
+        <a href="foto-wb-ozon.html">Для WB / Ozon</a>
+        <a href="skany-v-pdf.html">Сканы в PDF</a>
+        <a href="avito-watermark.html">Для Авито</a>
+      </nav>
+      <span class="privacy-badge">🔒 Без загрузки на сервер</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <h1>Обработка фото и файлов прямо в браузере</h1>
+        <p>Сжатие, конвертация, размер для маркетплейсов, PDF из сканов и водяные знаки. Файлы <strong>не отправляются в интернет</strong> — всё работает мгновенно и бесплатно на вашем устройстве.</p>
+        <div class="hero-pills">
+          <span class="pill">Без регистрации</span>
+          <span class="pill">Без водяных знаков</span>
+          <span class="pill">Пакетная обработка + ZIP</span>
+          <span class="pill">Вставка из буфера (Ctrl+V)</span>
+        </div>
+      </section>
+
+      <div id="toolTabs" class="tool-tabs" role="tablist" aria-label="Инструменты"></div>
+
+      <section class="workspace" aria-label="Рабочая область">
+        <div class="workspace-grid">
+          <aside id="controlsPanel" class="controls-panel"></aside>
+          <div>
+            <div id="dropzone" class="dropzone" role="button" tabindex="0" aria-label="Загрузить изображения">
+              <div class="dropzone-icon" aria-hidden="true">📁</div>
+              <p class="dropzone-title">Перетащите фото сюда или нажмите для выбора</p>
+              <p class="dropzone-sub">Поддерживаются JPG, PNG, WebP, GIF, BMP • можно вставить скриншот через Ctrl+V</p>
+              <input type="file" id="fileInput" accept="image/*" multiple hidden>
+            </div>
+            <div id="statusBanner" class="status-banner" role="status"></div>
+            <div id="actionBar" class="action-bar hidden"></div>
+            <div id="combinedPreview" class="preview-box hidden"></div>
+            <div id="fileList" class="file-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!--
+        Слот монетизации (РСЯ / CPA-партнёрка).
+        Раскомментируйте и замените код после подключения РСЯ или партнёрской ссылки.
+      <div class="partner-slot">
+        <div>
+          <span class="partner-slot-label">Партнёрский блок</span>
+          <h3>Рекламный блок / рекомендация сервиса</h3>
+          <p>Сюда можно вставить код РСЯ или нативную CPA-ссылку под нужную аудиторию.</p>
+        </div>
+        <a href="#" class="btn btn-secondary btn-sm">Подробнее</a>
+      </div>
+      -->
+
+      <section class="section">
+        <h2>Популярные готовые режимы</h2>
+        <div class="seo-links-grid">
+          <a href="szhatie-foto-gosuslugi.html" class="seo-link-card">
+            <strong>Сжать фото для Госуслуг</strong>
+            <span>Автоматическое уменьшение JPG до 500 КБ или 300 КБ без отправки сканов в сеть</span>
+          </a>
+          <a href="foto-wb-ozon.html" class="seo-link-card">
+            <strong>Размер фото для WB и Ozon</strong>
+            <span>Пакетная обрезка и подгонка карточек товаров под 900×1200 и 1200×1600 (3:4)</span>
+          </a>
+          <a href="skany-v-pdf.html" class="seo-link-card">
+            <strong>Объединить сканы в 1 PDF</strong>
+            <span>Сборка нескольких фотографий документов в аккуратный файл A4 с нужным порядком страниц</span>
+          </a>
+          <a href="avito-watermark.html" class="seo-link-card">
+            <strong>Водяной знак для Авито</strong>
+            <span>Защита фотографий объявлений полупрозрачной сеткой текста в один клик</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Почему это удобно и безопасно</h2>
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3>🔒 Полная приватность</h3>
+            <p>Файлы обрабатываются локально силами вашего браузера. Можно смело сжимать сканы паспорта, договоры и личные фото.</p>
+          </article>
+          <article class="feature-card">
+            <h3>⚡ Мгновенная скорость</h3>
+            <p>Не нужно ждать загрузки и скачивания с удалённого сервера — обработка занимает доли секунды даже при медленном интернете.</p>
+          </article>
+          <article class="feature-card">
+            <h3>📦 Пакетная работа + ZIP</h3>
+            <p>Загрузите сразу 10–30 фотографий, обработайте их по единому шаблону и скачайте все файлы одним ZIP-архивом.</p>
+          </article>
+          <article class="feature-card">
+            <h3>📱 Работает с телефона</h3>
+            <p>Удобный интерфейс для Android и iPhone — сжимайте фото с камеры и собирайте PDF прямо со смартфона.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Частые вопросы</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Куда загружаются мои фотографии и сканы?</summary>
+            <p>Никуда. Весь код работает исключительно внутри вашего браузера. Вы можете даже отключить интернет после открытия страницы — обработка продолжит работать.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Как сжать фото точно до 500 КБ для Госуслуг?</summary>
+            <p>Выберите инструмент «Сжатие фото», формат JPG, нажмите кнопку «≤ 500 КБ (Госуслуги)» и запустите сжатие. Алгоритм сам подберёт максимальное качество, чтобы уложиться в лимит.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Можно ли разместить две стороны паспорта на одном листе A4?</summary>
+            <p>Да. Откройте вкладку «Склеить / A4», загрузите два фото и выберите схему «Лист A4 (сканы друг под другом)». После этого файл можно скачать как JPG или PDF.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Сервис действительно бесплатный?</summary>
+            <p>Да, все основные инструменты доступны бесплатно, без регистрации и без лимитов на количество файлов.</p>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 ФайлБокс — локальные утилиты для работы с фото и файлами</div>
+      <div class="footer-links">
+        <a href="szhatie-foto-gosuslugi.html">Госуслуги</a>
+        <a href="foto-wb-ozon.html">WB / Ozon</a>
+        <a href="skany-v-pdf.html">Фото в PDF</a>
+        <a href="avito-watermark.html">Водяной знак</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/pdf.js"></script>
+  <script src="js/zip.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

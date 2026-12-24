@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Объединить фото и сканы в один PDF A4 онлайн бесплатно | ФайлБокс</title>
+  <meta name="description" content="Соберите несколько фотографий или сканов документов в один PDF-файл формата A4 прямо в браузере. Без регистрации, водяных знаков и отправки файлов на сервер.">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    window.FILEBOX_PRESET = {
+      tool: "pdf",
+      pdfPageSize: "a4-portrait",
+      pdfMargin: 20,
+      pdfQuality: 82
+    };
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">Ф</span>
+        <span>ФайлБокс</span>
+      </a>
+      <nav class="header-nav">
+        <a href="index.html">Все инструменты</a>
+        <a href="szhatie-foto-gosuslugi.html">Для Госуслуг</a>
+        <a href="foto-wb-ozon.html">Для WB / Ozon</a>
+        <a href="avito-watermark.html">Для Авито</a>
+      </nav>
+      <span class="privacy-badge">📄 PDF без сервера</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <h1>Объединить фото и сканы в один PDF (A4)</h1>
+        <p>Загрузите страницы документа, расставьте их в нужном порядке стрелками ↑ ↓ и скачайте готовый многостраничный PDF за секунду.</p>
+      </section>
+
+      <div id="toolTabs" class="tool-tabs" role="tablist"></div>
+
+      <section class="workspace">
+        <div class="workspace-grid">
+          <aside id="controlsPanel" class="controls-panel"></aside>
+          <div>
+            <div id="dropzone" class="dropzone" role="button" tabindex="0">
+              <div class="dropzone-icon" aria-hidden="true">📄</div>
+              <p class="dropzone-title">Добавьте фото страниц или сканы</p>
+              <p class="dropzone-sub">Все страницы будут собраны в один файл PDF прямо на вашем устройстве</p>
+              <input type="file" id="fileInput" accept="image/*" multiple hidden>
+            </div>
+            <div id="statusBanner" class="status-banner" role="status"></div>
+            <div id="actionBar" class="action-bar hidden"></div>
+            <div id="combinedPreview" class="preview-box hidden"></div>
+            <div id="fileList" class="file-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Частые сценарии</h2>
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3>Договор или акт на 5 страниц</h3>
+            <p>Сфотографируйте листы на телефон, загрузите их разом, настройте качество 75–82% — итоговый PDF получится лёгким и читаемым.</p>
+          </article>
+          <article class="feature-card">
+            <h3>2 разворота на одном листе A4</h3>
+            <p>Если нужно уместить две стороны документа на одной странице — переключитесь на инструмент «Склеить / A4».</p>
+          </article>
+          <article class="feature-card">
+            <h3>Безопасно для паспорта</h3>
+            <p>Генерация PDF происходит локально в JavaScript — ваши сканы не сохраняются ни на каких серверах.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 ФайлБокс</div>
+      <div class="footer-links">
+        <a href="index.html">Все инструменты</a>
+        <a href="szhatie-foto-gosuslugi.html">Госуслуги</a>
+        <a href="foto-wb-ozon.html">WB / Ozon</a>
+        <a href="avito-watermark.html">Водяной знак</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/pdf.js"></script>
+  <script src="js/zip.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
