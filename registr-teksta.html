@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Смена регистра и очистка текста — удалить дубликаты строк | ФайлБокс</title>
+  <meta name="description" content="Переведите текст в ЗАГЛАВНЫЕ или строчные буквы, уберите лишние пробелы, удалите дубликаты строк и отсортируйте список по алфавиту.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/registr-teksta.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>window.FILEBOX_UTIL_MODE = "registr";</script>
+</head>
+<body>
+  <header class="site-header"></header>
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-eyebrow">Aa Быстрая работа со списками и текстом</div>
+        <h1>Регистр и <span class="text-gradient">очистка текста</span></h1>
+        <p>Меняйте регистр в один клик, убирайте лишние пробелы и пустые строки, удаляйте дубликаты и сортируйте списки по алфавиту.</p>
+      </section>
+      <section class="workspace">
+        <textarea id="textInput" class="textarea" placeholder="Вставьте текст или список строк..."></textarea>
+        <div class="btn-row">
+          <button type="button" id="btnUpper" class="btn btn-secondary">ВСЕ ЗАГЛАВНЫЕ</button>
+          <button type="button" id="btnLower" class="btn btn-secondary">все строчные</button>
+          <button type="button" id="btnTitle" class="btn btn-secondary">Как В Заголовке</button>
+          <button type="button" id="btnSentence" class="btn btn-secondary">Как предложение</button>
+          <button type="button" id="btnSpaces" class="btn btn-secondary">Убрать лишние пробелы</button>
+          <button type="button" id="btnDedupe" class="btn btn-secondary">Удалить дубли строк</button>
+          <button type="button" id="btnSort" class="btn btn-secondary">Сортировать А→Я</button>
+        </div>
+        <div class="btn-row">
+          <button type="button" id="copyBtn" class="btn btn-primary">Копировать результат</button>
+          <button type="button" id="clearBtn" class="btn btn-danger-ghost">Очистить</button>
+        </div>
+        <div id="statusBanner" class="status-banner" role="status"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"></footer>
+  <script src="tools.js"></script>
+  <script src="utils.js"></script>
+</body>
+</html>

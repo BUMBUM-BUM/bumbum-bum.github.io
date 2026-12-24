@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Калькулятор НДС и процентов онлайн — начислить и выделить 5%, 7%, 10%, 20% | ФайлБокс</title>
+  <meta name="description" content="Быстрый расчёт НДС (выделить или начислить 5%, 7%, 10%, 20%), а также калькулятор процентов, скидок и наценки.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/nds-calculator.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>window.FILEBOX_UTIL_MODE = "nds";</script>
+</head>
+<body>
+  <header class="site-header"></header>
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-eyebrow">% Расчёты для счетов, скидок и цен</div>
+        <h1>Калькулятор <span class="text-gradient">НДС и процентов</span></h1>
+        <p>Мгновенно выделите или начислите НДС (5%, 7%, 10%, 20%) и посчитайте скидку, наценку или процент от любого числа.</p>
+      </section>
+      <section class="workspace" style="margin-bottom:22px;">
+        <h2 style="margin:0 0 14px;font-size:1.2rem;">Расчёт НДС</h2>
+        <div class="grid-2" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr));">
+          <div class="field"><label for="ndsSum">Сумма (₽)</label><input type="text" id="ndsSum" class="input" value="10000"></div>
+          <div class="field">
+            <label for="ndsRate">Ставка НДС</label>
+            <select id="ndsRate" class="select">
+              <option value="20" selected>20%</option>
+              <option value="10">10%</option>
+              <option value="7">7%</option>
+              <option value="5">5%</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ndsMode">Операция</label>
+            <select id="ndsMode" class="select">
+              <option value="add">Начислить НДС сверху</option>
+              <option value="extract">Выделить НДС из суммы</option>
+            </select>
+          </div>
+        </div>
+        <div class="mini-stats">
+          <div class="mini-stat"><strong id="resWithout">0 ₽</strong><span>Без НДС</span></div>
+          <div class="mini-stat"><strong id="resVat">0 ₽</strong><span>Сумма НДС</span></div>
+          <div class="mini-stat"><strong id="resTotal">0 ₽</strong><span>Итого с НДС</span></div>
+        </div>
+      </section>
+      <section class="workspace">
+        <h2 style="margin:0 0 14px;font-size:1.2rem;">Проценты, скидка и наценка</h2>
+        <div class="grid-2" style="max-width:480px;">
+          <div class="field"><label for="pctBase">Число</label><input type="number" id="pctBase" class="input" value="1000"></div>
+          <div class="field"><label for="pctVal">Процент (%)</label><input type="number" id="pctVal" class="input" value="15"></div>
+        </div>
+        <div class="mini-stats">
+          <div class="mini-stat"><strong id="pctOf">150</strong><span>Процент от числа</span></div>
+          <div class="mini-stat"><strong id="pctMinus">850</strong><span>Минус скидка</span></div>
+          <div class="mini-stat"><strong id="pctPlus">1150</strong><span>Плюс наценка</span></div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"></footer>
+  <script src="tools.js"></script>
+  <script src="utils.js"></script>
+</body>
+</html>

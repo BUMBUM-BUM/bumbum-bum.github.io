@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Типограф онлайн — кавычки «ёлочки», тире и пробелы | ФайлБокс</title>
+  <meta name="description" content="Автоматически приведите текст в аккуратный вид: замените прямые кавычки на «ёлочки», дефисы на длинное тире —, уберите лишние пробелы.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/typograf.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>window.FILEBOX_UTIL_MODE = "typograf";</script>
+</head>
+<body>
+  <header class="site-header"></header>
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-eyebrow">«» Красивое оформление статей и постов</div>
+        <h1><span class="text-gradient">Типограф</span> онлайн</h1>
+        <p>Одним кликом заменяем кавычки на «ёлочки», дефисы на длинное тире —, троеточия на … и вычищаем двойные пробелы.</p>
+      </section>
+      <section class="workspace">
+        <div class="field" style="margin-bottom:12px;">
+          <label for="textInput">Исходный текст</label>
+          <textarea id="textInput" class="textarea" placeholder='Вставьте текст, например: Привет - это "тест" ...  готово !'></textarea>
+        </div>
+        <div class="btn-row" style="margin-bottom:14px;">
+          <button type="button" id="runBtn" class="btn btn-primary">Оттипографировать</button>
+        </div>
+        <div class="field">
+          <label for="textOutput">Готовый текст</label>
+          <textarea id="textOutput" class="textarea" readonly></textarea>
+        </div>
+        <div class="btn-row">
+          <button type="button" id="copyBtn" class="btn btn-success">Копировать результат</button>
+        </div>
+        <div id="statusBanner" class="status-banner" role="status"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"></footer>
+  <script src="tools.js"></script>
+  <script src="utils.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Повернуть и отразить фото онлайн пакетно — 90°, 180°, зеркально | ФайлБокс</title>
+  <meta name="description" content="Бесплатно поверните одно или сразу несколько фото на 90°, 180° или отразите зеркально. Пакетное скачивание одним ZIP без загрузки на сервер.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/rotate-foto.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>window.FILEBOX_UTIL_MODE = "rotate";</script>
+</head>
+<body>
+  <header class="site-header"></header>
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-eyebrow">🔁 Пакетный поворот и зеркало</div>
+        <h1>Поворот и <span class="text-gradient">отражение фото</span></h1>
+        <p>Быстро переверните перевёрнутые сканы или фотографии товаров на 90°/180° либо отразите их зеркально.</p>
+      </section>
+      <section class="workspace">
+        <div class="workspace-grid">
+          <aside class="controls-panel">
+            <h3 class="controls-title">Действия</h3>
+            <div class="grid-2">
+              <button type="button" id="rotLeft" class="btn btn-secondary">↺ −90°</button>
+              <button type="button" id="rotRight" class="btn btn-secondary">↻ +90°</button>
+            </div>
+            <button type="button" id="rot180" class="btn btn-secondary btn-block">⇅ Перевернуть 180°</button>
+            <div class="grid-2">
+              <button type="button" id="flipH" class="btn btn-secondary">⇄ По горизонт.</button>
+              <button type="button" id="flipV" class="btn btn-secondary">⇵ По вертик.</button>
+            </div>
+            <button type="button" id="downloadBtn" class="btn btn-success btn-block" disabled>⬇ Скачать результат</button>
+          </aside>
+          <div class="workspace-main">
+            <div id="dropzone" class="dropzone" role="button" tabindex="0">
+              <div class="dropzone-icon" aria-hidden="true">🔁</div>
+              <p class="dropzone-title">Выберите фото (можно сразу несколько)</p>
+              <p class="dropzone-sub">Для нескольких файлов автоматически соберётся ZIP</p>
+              <span class="dropzone-cta">Выбрать файлы</span>
+              <input type="file" id="fileInput" accept="image/*" multiple hidden>
+            </div>
+            <div id="statusBanner" class="status-banner" role="status"></div>
+            <div id="rotatePreview" class="preview-box hidden"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"></footer>
+  <script src="tools.js"></script>
+  <script src="zip.js"></script>
+  <script src="utils.js"></script>
+</body>
+</html>

@@ -1211,17 +1211,6 @@
   }
 
   function init() {
-    // Mobile menu toggle
-    const menuToggle = $("#menuToggle");
-    const mobileMenu = $("#mobileMenu");
-    if (menuToggle && mobileMenu) {
-      menuToggle.addEventListener("click", () => {
-        const isOpen = mobileMenu.classList.toggle("open");
-        menuToggle.setAttribute("aria-expanded", String(isOpen));
-        menuToggle.textContent = isOpen ? "✕" : "☰";
-      });
-    }
-
     const dropzone = $("#dropzone");
     const fileInput = $("#fileInput");
 

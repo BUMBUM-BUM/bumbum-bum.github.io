@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Размыть часть фото онлайн — замазать лицо, номер, текст | ФайлБокс</title>
+  <meta name="description" content="Бесплатно замажьте или размойте лицо, номер машины или личные данные на фото и скриншоте. Работает мышкой и пальцем прямо в браузере.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/blur-foto.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>window.FILEBOX_UTIL_MODE = "blur";</script>
+</head>
+<body>
+  <header class="site-header"></header>
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-eyebrow">🕵️ Цензура и защита приватности</div>
+        <h1>Размытие <span class="text-gradient">части фото</span> онлайн</h1>
+        <p>Загрузите снимок или скриншот и выделите прямоугольник мышкой или пальцем — выбранная область мгновенно размоется.</p>
+      </section>
+      <section class="workspace">
+        <div class="workspace-grid">
+          <aside class="controls-panel">
+            <h3 class="controls-title">Настройки размытия</h3>
+            <div class="field">
+              <label for="blurMode">Стиль скрытия</label>
+              <select id="blurMode" class="select">
+                <option value="pixel">Пикселизация (надёжнее)</option>
+                <option value="blur">Мягкое размытие</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="blurPower">Сила эффекта</label>
+              <input type="range" id="blurPower" class="range" min="6" max="32" value="14">
+            </div>
+            <button type="button" id="resetBtn" class="btn btn-secondary btn-block" disabled>↺ Вернуть оригинал</button>
+            <button type="button" id="downloadBtn" class="btn btn-success btn-block" disabled>⬇ Скачать JPG</button>
+          </aside>
+          <div class="workspace-main">
+            <div id="dropzone" class="dropzone" role="button" tabindex="0">
+              <div class="dropzone-icon" aria-hidden="true">🕵️</div>
+              <p class="dropzone-title">Выберите фото или скриншот</p>
+              <p class="dropzone-sub">Выделяйте сколько угодно областей подряд • 100% локально</p>
+              <span class="dropzone-cta">Выбрать фото</span>
+              <input type="file" id="fileInput" accept="image/*" hidden>
+            </div>
+            <div id="statusBanner" class="status-banner" role="status"></div>
+            <div id="blurStage" class="preview-box hidden">
+              <div class="canvas-stage">
+                <canvas id="blurCanvas"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"></footer>
+  <script src="tools.js"></script>
+  <script src="utils.js"></script>
+</body>
+</html>

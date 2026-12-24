@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Сумма прописью онлайн — число в текст с НДС для договоров | ФайлБокс</title>
+  <meta name="description" content="Бесплатно переведите сумму в рублях и копейках в текст прописью для счетов, актов, расписок и договоров. С поддержкой НДС 5%, 7%, 10% и 20%.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/chislo-propisyu.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>window.FILEBOX_UTIL_MODE = "propisyu";</script>
+</head>
+<body>
+  <header class="site-header"></header>
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-eyebrow">₽ Для договоров, счетов, актов и расписок</div>
+        <h1>Сумма <span class="text-gradient">прописью</span> онлайн</h1>
+        <p>Переведите число в аккуратную формулировку с рублями, копейками и выделением НДС — и скопируйте прямо в документ.</p>
+      </section>
+      <section class="workspace">
+        <div class="grid-2" style="max-width:640px;">
+          <div class="field">
+            <label for="sumInput">Сумма (₽)</label>
+            <input type="text" id="sumInput" class="input" value="12450.50" placeholder="Например: 12450.50">
+          </div>
+          <div class="field">
+            <label for="vatSelect">Добавить НДС</label>
+            <select id="vatSelect" class="select">
+              <option value="0">Без НДС</option>
+              <option value="20" selected>В т.ч. НДС 20%</option>
+              <option value="10">В т.ч. НДС 10%</option>
+              <option value="7">В т.ч. НДС 7%</option>
+              <option value="5">В т.ч. НДС 5%</option>
+            </select>
+          </div>
+        </div>
+        <div id="sumOutput" class="output-highlight"></div>
+        <div class="btn-row">
+          <button type="button" id="copyBtn" class="btn btn-primary">Копировать строку</button>
+        </div>
+        <div id="statusBanner" class="status-banner" role="status"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"></footer>
+  <script src="tools.js"></script>
+  <script src="utils.js"></script>
+</body>
+</html>

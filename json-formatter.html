@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>JSON форматтер, валидатор и конвертер в CSV онлайн | ФайлБокс</title>
+  <meta name="description" content="Бесплатное форматирование, проверка синтаксиса, минификация JSON и выгрузка массива JSON в таблицу CSV (Excel) прямо в браузере.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/json-formatter.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>window.FILEBOX_UTIL_MODE = "json";</script>
+</head>
+<body>
+  <header class="site-header"></header>
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-eyebrow">{ } Для разработчиков, аналитиков и таблиц</div>
+        <h1>JSON форматтер <span class="text-gradient">и экспорт в CSV</span></h1>
+        <p>Проверяйте, красиво форматируйте, сжимайте JSON и выгружайте массивы объектов в CSV (открывается в Excel с кириллицей).</p>
+      </section>
+      <section class="workspace">
+        <textarea id="jsonInput" class="textarea mono" style="min-height:240px;">[{"id":1,"name":"ФайлБокс","price":0},{"id":2,"name":"Режим","price":0}]</textarea>
+        <div class="btn-row">
+          <button type="button" id="btnPretty" class="btn btn-primary">Отформатировать</button>
+          <button type="button" id="btnMinify" class="btn btn-secondary">Сжать (minify)</button>
+          <button type="button" id="btnValidate" class="btn btn-secondary">Проверить</button>
+          <button type="button" id="btnCsv" class="btn btn-success">⬇ Скачать CSV</button>
+          <button type="button" id="copyBtn" class="btn btn-secondary">Копировать</button>
+        </div>
+        <div id="statusBanner" class="status-banner" role="status"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"></footer>
+  <script src="tools.js"></script>
+  <script src="utils.js"></script>
+</body>
+</html>

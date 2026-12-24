@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Генератор UTM-меток онлайн — Яндекс Директ, VK, Telegram | ФайлБокс</title>
+  <meta name="description" content="Бесплатный конструктор UTM-меток для рекламных ссылок: пресеты для Яндекс Директ, VK Рекламы и Telegram-посевов.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/utm-generator.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>window.FILEBOX_UTIL_MODE = "utm";</script>
+</head>
+<body>
+  <header class="site-header"></header>
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-eyebrow">🔗 Для рекламы и аналитики трафика</div>
+        <h1>Генератор <span class="text-gradient">UTM-меток</span> онлайн</h1>
+        <p>Быстро соберите чистую ссылку с метками под Яндекс Директ, ВКонтакте или посевы в Telegram-каналах.</p>
+      </section>
+      <section class="workspace">
+        <div class="preset-chips" style="margin-bottom:16px;">
+          <button type="button" class="chip" data-utm-preset="yandex|cpc">Яндекс Директ</button>
+          <button type="button" class="chip" data-utm-preset="vk|cpc">VK Реклама</button>
+          <button type="button" class="chip" data-utm-preset="telegram|post">Telegram-посев</button>
+          <button type="button" class="chip" data-utm-preset="email|newsletter">Рассылка</button>
+        </div>
+        <div class="field" style="margin-bottom:12px;">
+          <label for="utmUrl">Адрес страницы</label>
+          <input type="text" id="utmUrl" class="input utm-input" value="https://bumbum-bum.github.io/">
+        </div>
+        <div class="grid-2" style="margin-bottom:12px;">
+          <div class="field"><label for="utmSource">utm_source</label><input type="text" id="utmSource" class="input utm-input" value="telegram"></div>
+          <div class="field"><label for="utmMedium">utm_medium</label><input type="text" id="utmMedium" class="input utm-input" value="post"></div>
+          <div class="field"><label for="utmCampaign">utm_campaign</label><input type="text" id="utmCampaign" class="input utm-input" placeholder="launch_promo"></div>
+          <div class="field"><label for="utmContent">utm_content</label><input type="text" id="utmContent" class="input utm-input" placeholder="button_top"></div>
+        </div>
+        <div class="field" style="margin-bottom:12px;">
+          <label for="utmTerm">utm_term</label>
+          <input type="text" id="utmTerm" class="input utm-input" placeholder="ключевое слово (необязательно)">
+        </div>
+        <div class="field">
+          <label for="utmOutput">Готовая ссылка</label>
+          <textarea id="utmOutput" class="textarea mono" style="min-height:90px;" readonly></textarea>
+        </div>
+        <div class="btn-row">
+          <button type="button" id="copyBtn" class="btn btn-primary">Копировать ссылку</button>
+        </div>
+        <div id="statusBanner" class="status-banner" role="status"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"></footer>
+  <script src="tools.js"></script>
+  <script src="utils.js"></script>
+</body>
+</html>

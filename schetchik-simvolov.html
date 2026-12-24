@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Счётчик символов, слов и времени чтения онлайн | ФайлБокс</title>
+  <meta name="description" content="Бесплатный подсчёт знаков с пробелами и без, слов, строк, абзацев и времени чтения текста. Мгновенно, прямо в браузере.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/schetchik-simvolov.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>window.FILEBOX_UTIL_MODE = "counter";</script>
+</head>
+<body>
+  <header class="site-header"></header>
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-eyebrow">🔢 Для копирайтеров, SEO и студентов</div>
+        <h1>Счётчик <span class="text-gradient">символов и слов</span></h1>
+        <p>Вставьте или наберите текст — мгновенно посчитаем знаки с пробелами и без, слова, строки, абзацы и примерное время чтения.</p>
+      </section>
+      <section class="workspace">
+        <textarea id="textInput" class="textarea" placeholder="Вставьте или введите ваш текст сюда..."></textarea>
+        <div class="mini-stats">
+          <div class="mini-stat"><strong id="stChars">0</strong><span>Символов всего</span></div>
+          <div class="mini-stat"><strong id="stNoSpaces">0</strong><span>Без пробелов</span></div>
+          <div class="mini-stat"><strong id="stWords">0</strong><span>Слов</span></div>
+          <div class="mini-stat"><strong id="stLines">0</strong><span>Строк</span></div>
+          <div class="mini-stat"><strong id="stParas">0</strong><span>Абзацев</span></div>
+          <div class="mini-stat"><strong id="stRead">0 мин</strong><span>Время чтения</span></div>
+        </div>
+        <div class="btn-row">
+          <button type="button" id="copyBtn" class="btn btn-primary">Копировать текст</button>
+          <button type="button" id="clearBtn" class="btn btn-secondary">Очистить</button>
+        </div>
+        <div id="statusBanner" class="status-banner" role="status"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"></footer>
+  <script src="tools.js"></script>
+  <script src="utils.js"></script>
+</body>
+</html>

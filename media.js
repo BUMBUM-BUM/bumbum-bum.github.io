@@ -382,7 +382,6 @@
   }
 
   function init() {
-    initMobileMenu();
     const mode = window.FILEBOX_MEDIA_MODE || "trim";
     if (mode === "frame") initVideoFrameMode();
     else initAudioModes(mode);

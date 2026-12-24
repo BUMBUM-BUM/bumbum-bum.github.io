@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Генератор Favicon онлайн — 16×16, 32×32, 180×180, 512×512 PNG | ФайлБокс</title>
+  <meta name="description" content="Сделайте готовый набор иконок favicon для сайта из любой картинки: 16×16, 32×32, 48×48, 180×180 (Apple Touch), 192×192 и 512×512 PNG одним ZIP.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/favicon-generator.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>window.FILEBOX_UTIL_MODE = "favicon";</script>
+</head>
+<body>
+  <header class="site-header"></header>
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-eyebrow">✨ Набор иконок для сайта в 1 клик</div>
+        <h1>Генератор <span class="text-gradient">Favicon PNG</span></h1>
+        <p>Загрузите логотип — получите сразу 6 стандартных размеров (включая `apple-touch-icon` 180×180) одним ZIP-архивом.</p>
+      </section>
+      <section class="workspace">
+        <div class="workspace-grid">
+          <aside class="controls-panel">
+            <h3 class="controls-title">Что войдёт в архив</h3>
+            <p style="font-size:0.86rem;color:var(--text-secondary);margin:0;">
+              • <code>favicon-16x16.png</code><br>
+              • <code>favicon-32x32.png</code><br>
+              • <code>favicon-48x48.png</code><br>
+              • <code>apple-touch-icon.png</code> (180×180)<br>
+              • <code>favicon-192x192.png</code><br>
+              • <code>favicon-512x512.png</code>
+            </p>
+            <button type="button" id="downloadBtn" class="btn btn-success btn-block" disabled>⬇ Скачать все иконки ZIP</button>
+          </aside>
+          <div class="workspace-main">
+            <div id="dropzone" class="dropzone" role="button" tabindex="0">
+              <div class="dropzone-icon" aria-hidden="true">✨</div>
+              <p class="dropzone-title">Выберите квадратный логотип (PNG/JPG/SVG)</p>
+              <p class="dropzone-sub">Не отправляется на сервер • мгновенная нарезка</p>
+              <span class="dropzone-cta">Выбрать логотип</span>
+              <input type="file" id="fileInput" accept="image/*" hidden>
+            </div>
+            <div id="statusBanner" class="status-banner" role="status"></div>
+            <div id="favPreview" class="preview-box hidden"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"></footer>
+  <script src="tools.js"></script>
+  <script src="zip.js"></script>
+  <script src="utils.js"></script>
+</body>
+</html>

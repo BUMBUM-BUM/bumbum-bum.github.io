@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Генератор QR-кодов онлайн бесплатно — скачать PNG | ФайлБокс</title>
+  <meta name="description" content="Создайте QR-код для ссылки, Wi-Fi, телефона или текста (включая русский язык) и скачайте в PNG без регистрации и водяных знаков.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/qr-generator.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header"></header>
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-eyebrow">📱 Работает без интернета и без лимитов</div>
+        <h1>Генератор <span class="text-gradient">QR-кодов</span> онлайн</h1>
+        <p>Создайте чёткий QR-код для ссылки, контакта, Wi-Fi или текста на русском языке и скачайте в высоком разрешении PNG.</p>
+      </section>
+      <section class="workspace">
+        <div class="workspace-grid">
+          <aside class="controls-panel">
+            <h3 class="controls-title">Содержимое QR-кода</h3>
+            <div class="field">
+              <label for="qrText">Ссылка или текст</label>
+              <textarea id="qrText" class="textarea" style="min-height:110px;">https://bumbum-bum.github.io/</textarea>
+            </div>
+            <div class="grid-2">
+              <div class="field">
+                <label for="qrFg">Цвет кода</label>
+                <input type="color" id="qrFg" class="color-picker" style="width:100%" value="#14161f">
+              </div>
+              <div class="field">
+                <label for="qrBg">Цвет фона</label>
+                <input type="color" id="qrBg" class="color-picker" style="width:100%" value="#ffffff">
+              </div>
+            </div>
+            <button type="button" id="qrDownloadBtn" class="btn btn-success btn-block">⬇ Скачать QR-код PNG</button>
+          </aside>
+          <div class="workspace-main" style="text-align:center;">
+            <div class="preview-box" style="margin-top:0;padding:28px;">
+              <canvas id="qrCanvas" style="max-width:300px;width:100%;height:auto;border-radius:12px;border:1px solid var(--border);margin:0 auto;"></canvas>
+              <p id="qrHint" style="margin:12px 0 0;font-size:0.86rem;color:var(--text-muted);">Наведите камеру телефона, чтобы проверить сканирование.</p>
+            </div>
+            <div id="statusBanner" class="status-banner" role="status"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"></footer>
+  <script src="tools.js"></script>
+  <script src="qr.js"></script>
+  <script>
+    (function () {
+      const inp = document.getElementById("qrText");
+      const fg = document.getElementById("qrFg");
+      const bg = document.getElementById("qrBg");
+      const canvas = document.getElementById("qrCanvas");
+      const status = document.getElementById("statusBanner");
+      const render = () => {
+        const val = (inp.value || "").trim() || "https://bumbum-bum.github.io/";
+        try {
+          window.FileBoxQR.drawToCanvas(canvas, val, { scale: 12, margin: 4, fg: fg.value, bg: bg.value });
+          status.className = "status-banner";
+        } catch (e) {
+          status.textContent = e.message;
+          status.className = "status-banner show error";
+        }
+      };
+      inp.addEventListener("input", render);
+      fg.addEventListener("input", render);
+      bg.addEventListener("input", render);
+      document.getElementById("qrDownloadBtn").addEventListener("click", () => {
+        canvas.toBlob((blob) => {
+          if (!blob) return;
+          const a = document.createElement("a");
+          a.href = URL.createObjectURL(blob);
+          a.download = "filebox_qrcode.png";
+          a.click();
+        }, "image/png");
+      });
+      render();
+    })();
+  </script>
+</body>
+</html>
