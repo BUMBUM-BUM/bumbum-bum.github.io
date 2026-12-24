@@ -652,13 +652,27 @@
      Rendering
      ------------------------------------------------------------------------ */
 
+  const TAB_ICONS = {
+    compress: '<path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/>',
+    convert: '<path d="M17 2l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/>',
+    resize: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M3 9h18"/>',
+    pdf: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/>',
+    watermark: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>',
+    collage: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/>',
+    exif: '<path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/>'
+  };
+
+  function tabSvg(id) {
+    return `<svg class="fb-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TAB_ICONS[id] || TAB_ICONS.compress}</svg>`;
+  }
+
   function renderTabs() {
     const el = $("#toolTabs");
     if (!el) return;
     el.innerHTML = TOOLS.map(
       (t) => `
       <button type="button" class="tool-tab ${state.activeTool === t.id ? "active" : ""}" data-tool="${t.id}">
-        <span class="tool-tab-icon" aria-hidden="true">${t.icon}</span>
+        <span class="tool-tab-icon" aria-hidden="true">${tabSvg(t.id)}</span>
         <span>
           <span class="tool-tab-title">${t.title}</span>
           <span class="tool-tab-sub">${t.sub}</span>
