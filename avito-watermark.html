@@ -3,8 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
   <title>Наложить водяной знак на фото для Авито онлайн бесплатно | ФайлБокс</title>
   <meta name="description" content="Бесплатная защита фотографий объявлений для Авито, Юлы и соцсетей: наложите полупрозрачный водяной знак сеткой сразу на несколько фото и скачайте ZIP.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/filebox.ru/avito-watermark.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Водяной знак на фото для Авито — ФайлБокс">
+  <meta property="og:description" content="Защита фотографий объявлений полупрозрачной сеткой текста сразу на всю пачку.">
   <link rel="stylesheet" href="styles.css">
   <script>
     window.FILEBOX_PRESET = {
@@ -23,24 +29,35 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand">
-        <span class="brand-icon" aria-hidden="true">Ф</span>
-        <span>ФайлБокс</span>
+        <img src="favicon.svg" alt="" class="brand-mark" width="36" height="36">
+        <span class="brand-word">Файл<span class="brand-accent">Бокс</span></span>
       </a>
       <nav class="header-nav">
         <a href="index.html">Все инструменты</a>
-        <a href="szhatie-foto-gosuslugi.html">Для Госуслуг</a>
-        <a href="foto-wb-ozon.html">Для WB / Ozon</a>
+        <a href="szhatie-foto-gosuslugi.html">Госуслуги</a>
+        <a href="foto-wb-ozon.html">WB / Ozon</a>
         <a href="skany-v-pdf.html">Сканы в PDF</a>
+        <a href="avito-watermark.html" class="active-link">Для Авито</a>
       </nav>
-      <span class="privacy-badge">🛡️ Защита фото</span>
+      <div class="header-right">
+        <span class="privacy-badge">🛡️ Защита фото</span>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      </div>
     </div>
+    <nav id="mobileMenu" class="mobile-menu">
+      <a href="index.html"><span>🏠 Все инструменты</span><span>→</span></a>
+      <a href="szhatie-foto-gosuslugi.html"><span>🪪 Сжать фото для Госуслуг</span><span>→</span></a>
+      <a href="foto-wb-ozon.html"><span>🛍️ Размер фото для WB и Ozon</span><span>→</span></a>
+      <a href="skany-v-pdf.html"><span>📄 Объединить сканы в PDF</span><span>→</span></a>
+    </nav>
   </header>
 
   <main>
     <div class="container">
       <section class="hero">
-        <h1>Водяной знак на фото для Авито онлайн</h1>
-        <p>Защитите свои фотографии товаров, авто или недвижимости от копирования конкурентами. Наложите текст сеткой сразу на всю пачку фото.</p>
+        <div class="hero-eyebrow">🛡️ Защита объявлений от копирования</div>
+        <h1>Водяной знак на фото <span class="text-gradient">для Авито</span></h1>
+        <p>Защитите фотографии товаров, авто или недвижимости от кражи конкурентами. Наложите текст сеткой сразу на всю пачку фото.</p>
       </section>
 
       <div id="toolTabs" class="tool-tabs" role="tablist"></div>
@@ -48,11 +65,12 @@
       <section class="workspace">
         <div class="workspace-grid">
           <aside id="controlsPanel" class="controls-panel"></aside>
-          <div>
+          <div class="workspace-main">
             <div id="dropzone" class="dropzone" role="button" tabindex="0">
               <div class="dropzone-icon" aria-hidden="true">🛡️</div>
               <p class="dropzone-title">Загрузите фото для защиты</p>
-              <p class="dropzone-sub">Введите свой текст слева (например, название магазина или номер объявления)</p>
+              <p class="dropzone-sub">Введите свой текст (название магазина или номер объявления)</p>
+              <span class="dropzone-cta">Выбрать файлы</span>
               <input type="file" id="fileInput" accept="image/*" multiple hidden>
             </div>
             <div id="statusBanner" class="status-banner" role="status"></div>
@@ -67,16 +85,19 @@
         <h2>Как лучше настроить водяной знак</h2>
         <div class="features-grid">
           <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">💧</div>
             <h3>Прозрачность 25–40%</h3>
             <p>Такой знак хорошо виден и мешает украсть фото, но не закрывает детали самого товара для покупателя.</p>
           </article>
           <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🕸️</div>
             <h3>Режим «Сетка»</h3>
             <p>Надёжнее углового логотипа — его нельзя просто обрезать в редакторе на телефоне.</p>
           </article>
           <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🎨</div>
             <h3>Контраст</h3>
-            <p>Для светлых фото (стены, белый фон) выберите тёмно-серый цвет текста; для тёмных — белый.</p>
+            <p>Для светлых фото выберите тёмно-серый цвет текста; для тёмных — белый.</p>
           </article>
         </div>
       </section>
@@ -85,7 +106,10 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 ФайлБокс</div>
+      <div class="footer-brand">
+        <img src="favicon.svg" alt="" width="24" height="24">
+        <span>ФайлБокс</span>
+      </div>
       <div class="footer-links">
         <a href="index.html">Все инструменты</a>
         <a href="szhatie-foto-gosuslugi.html">Госуслуги</a>

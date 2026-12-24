@@ -648,6 +648,10 @@
         resetResults();
         clearStatus();
         render();
+        const activeBtn = el.querySelector(".tool-tab.active");
+        if (activeBtn && typeof activeBtn.scrollIntoView === "function") {
+          activeBtn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+        }
       });
     });
   }
@@ -1151,11 +1155,28 @@
   }
 
   function init() {
+    // Mobile menu toggle
+    const menuToggle = $("#menuToggle");
+    const mobileMenu = $("#mobileMenu");
+    if (menuToggle && mobileMenu) {
+      menuToggle.addEventListener("click", () => {
+        const isOpen = mobileMenu.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        menuToggle.textContent = isOpen ? "✕" : "☰";
+      });
+    }
+
     const dropzone = $("#dropzone");
     const fileInput = $("#fileInput");
 
     if (dropzone && fileInput) {
       dropzone.addEventListener("click", () => fileInput.click());
+      dropzone.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          fileInput.click();
+        }
+      });
       fileInput.addEventListener("change", () => {
         if (fileInput.files?.length) addFiles(fileInput.files);
         fileInput.value = "";
