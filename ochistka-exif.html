@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Удалить EXIF-данные и геолокацию с фото онлайн бесплатно | ФайлБокс</title>
+  <meta name="description" content="Бесплатная очистка метаданных EXIF: удалите GPS-координаты, модель телефона и дату съёмки с фотографии перед публикацией на Авито или в соцсетях. Без загрузки на сервер.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/ochistka-exif.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Удалить EXIF и геолокацию с фото — ФайлБокс">
+  <meta property="og:description" content="Очистите GPS-координаты и скрытые метаданные со снимков прямо в браузере.">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    window.FILEBOX_PRESET = {
+      tool: "exif",
+      exifFormat: "image/jpeg",
+      exifQuality: 95
+    };
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="favicon.svg" alt="" class="brand-mark" width="36" height="36">
+        <span class="brand-word">Файл<span class="brand-accent">Бокс</span></span>
+      </a>
+      <nav class="header-nav">
+        <a href="index.html">Все инструменты</a>
+        <a href="avito-watermark.html">Для Авито</a>
+        <a href="szhatie-foto-gosuslugi.html">Госуслуги</a>
+        <a href="skany-v-pdf.html">Сканы в PDF</a>
+      </nav>
+      <div class="header-right">
+        <span class="privacy-badge">🧹 Защита приватности</span>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <nav id="mobileMenu" class="mobile-menu">
+      <a href="index.html"><span>🏠 Все инструменты</span><span>→</span></a>
+      <a href="avito-watermark.html"><span>🛡️ Водяной знак для Авито</span><span>→</span></a>
+      <a href="pasport-na-liste-a4.html"><span>🧩 Паспорт на лист A4</span><span>→</span></a>
+      <a href="webp-v-jpg.html"><span>🔄 WebP в JPG</span><span>→</span></a>
+    </nav>
+  </header>
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-eyebrow">🧹 Приватность перед публикацией в сети</div>
+        <h1>Удалить EXIF и <span class="text-gradient">геолокацию с фото</span></h1>
+        <p>Обычный снимок со смартфона часто хранит адрес места съёмки, модель телефона и точное время. Очистите эти данные в один клик — локально и бесплатно.</p>
+      </section>
+      <div id="toolTabs" class="tool-tabs" role="tablist"></div>
+      <section class="workspace">
+        <div class="workspace-grid">
+          <aside id="controlsPanel" class="controls-panel"></aside>
+          <div class="workspace-main">
+            <div id="dropzone" class="dropzone" role="button" tabindex="0">
+              <div class="dropzone-icon" aria-hidden="true">🧹</div>
+              <p class="dropzone-title">Выберите фото для очистки метаданных</p>
+              <p class="dropzone-sub">Результат полностью лишён GPS, EXIF и скрытых тегов</p>
+              <span class="dropzone-cta">Выбрать файлы</span>
+              <input type="file" id="fileInput" accept="image/*" multiple hidden>
+            </div>
+            <div id="statusBanner" class="status-banner" role="status"></div>
+            <div id="actionBar" class="action-bar hidden"></div>
+            <div id="combinedPreview" class="preview-box hidden"></div>
+            <div id="fileList" class="file-list"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><img src="favicon.svg" alt="" width="24" height="24"><span>ФайлБокс</span></div>
+      <div class="footer-links">
+        <a href="index.html">Все инструменты</a>
+        <a href="avito-watermark.html">Для Авито</a>
+        <a href="pasport-na-liste-a4.html">Паспорт A4</a>
+        <a href="skany-v-pdf.html">Фото в PDF</a>
+      </div>
+    </div>
+  </footer>
+  <script src="pdf.js"></script>
+  <script src="zip.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

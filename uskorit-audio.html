@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Ускорить, замедлить и усилить громкость аудио онлайн | ФайлБокс</title>
+  <meta name="description" content="Бесплатно измените скорость (0.5×–2×) и громкость (до 300%) MP3, WAV и голосовых сообщений прямо в браузере, без отправки файлов на сервер.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/uskorit-audio.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>window.FILEBOX_MEDIA_MODE = "speed";</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="favicon.svg" alt="" class="brand-mark" width="36" height="36">
+        <span class="brand-word">Файл<span class="brand-accent">Бокс</span></span>
+      </a>
+      <nav class="header-nav">
+        <a href="index.html">Фото и PDF</a>
+        <a href="audio-cutter.html">Обрезка аудио</a>
+        <a href="zvuk-iz-video.html">Звук из видео</a>
+        <a href="skrinshot-iz-video.html">Кадр из видео</a>
+        <a href="uskorit-audio.html" class="active-link">Скорость звука</a>
+      </nav>
+      <div class="header-right">
+        <span class="privacy-badge">⏩ Без сервера</span>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <nav id="mobileMenu" class="mobile-menu">
+      <a href="index.html"><span>🏠 Фото и PDF</span><span>→</span></a>
+      <a href="audio-cutter.html"><span>✂️ Обрезать аудио</span><span>→</span></a>
+      <a href="zvuk-iz-video.html"><span>🎵 Извлечь звук из видео</span><span>→</span></a>
+      <a href="skrinshot-iz-video.html"><span>🎬 Кадр из видео</span><span>→</span></a>
+    </nav>
+  </header>
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-eyebrow">⏩ Для голосовых, подкастов и треков</div>
+        <h1>Ускорить и усилить <span class="text-gradient">громкость аудио</span></h1>
+        <p>Плавно меняйте скорость воспроизведения (от 0.5× до 2×) и увеличивайте громкость тихих записей до 300% прямо в браузере.</p>
+      </section>
+      <section class="workspace">
+        <div class="workspace-grid">
+          <aside class="controls-panel">
+            <h3 class="controls-title">Параметры звука</h3>
+            <div class="field">
+              <div class="field-row">
+                <label for="speedRate">Скорость</label>
+                <span class="field-value" id="speedRateVal">1.00×</span>
+              </div>
+              <input type="range" id="speedRate" class="range" min="0.5" max="2.0" step="0.05" value="1">
+            </div>
+            <div class="field">
+              <div class="field-row">
+                <label for="gainVol">Громкость</label>
+                <span class="field-value" id="gainVolVal">100%</span>
+              </div>
+              <input type="range" id="gainVol" class="range" min="0.2" max="3.0" step="0.1" value="1">
+            </div>
+            <button type="button" id="processBtn" class="btn btn-primary btn-block" disabled>Применить и создать WAV</button>
+          </aside>
+          <div class="workspace-main">
+            <div id="dropzone" class="dropzone" role="button" tabindex="0">
+              <div class="dropzone-icon" aria-hidden="true">⏩</div>
+              <p class="dropzone-title">Перетащите аудио или голосовое сообщение</p>
+              <p class="dropzone-sub">Поддерживаются MP3, WAV, OGG, M4A • локальная обработка</p>
+              <span class="dropzone-cta">Выбрать аудио</span>
+              <input type="file" id="fileInput" accept="audio/*" hidden>
+            </div>
+            <div id="statusBanner" class="status-banner" role="status"></div>
+            <div id="mediaPreview" class="preview-box hidden"></div>
+            <div id="resultBox" class="preview-box hidden"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><img src="favicon.svg" alt="" width="24" height="24"><span>ФайлБокс</span></div>
+      <div class="footer-links">
+        <a href="index.html">Фото и PDF</a>
+        <a href="audio-cutter.html">Обрезка аудио</a>
+        <a href="zvuk-iz-video.html">Звук из видео</a>
+        <a href="skrinshot-iz-video.html">Кадр из видео</a>
+      </div>
+    </div>
+  </footer>
+  <script src="media.js"></script>
+</body>
+</html>

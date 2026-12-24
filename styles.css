@@ -368,15 +368,9 @@ main {
 
 .tool-tabs {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(142px, 1fr));
   gap: 10px;
   margin-bottom: 18px;
-}
-
-@media (max-width: 1060px) {
-  .tool-tabs {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
 }
 
 @media (max-width: 640px) {

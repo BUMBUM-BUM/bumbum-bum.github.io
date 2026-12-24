@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Сохранить кадр из видео онлайн — скриншот в PNG/JPG в HD | ФайлБокс</title>
+  <meta name="description" content="Бесплатно сделайте точный скриншот любого кадра из видео (MP4, WebM, MOV) в полном разрешении без кнопок плеера и потери качества.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/skrinshot-iz-video.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>window.FILEBOX_MEDIA_MODE = "frame";</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="favicon.svg" alt="" class="brand-mark" width="36" height="36">
+        <span class="brand-word">Файл<span class="brand-accent">Бокс</span></span>
+      </a>
+      <nav class="header-nav">
+        <a href="index.html">Фото и PDF</a>
+        <a href="audio-cutter.html">Обрезка аудио</a>
+        <a href="zvuk-iz-video.html">Звук из видео</a>
+        <a href="skrinshot-iz-video.html" class="active-link">Кадр из видео</a>
+        <a href="uskorit-audio.html">Скорость звука</a>
+      </nav>
+      <div class="header-right">
+        <span class="privacy-badge">🎬 Оригинальное HD</span>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <nav id="mobileMenu" class="mobile-menu">
+      <a href="index.html"><span>🏠 Фото и PDF</span><span>→</span></a>
+      <a href="audio-cutter.html"><span>✂️ Обрезать аудио</span><span>→</span></a>
+      <a href="zvuk-iz-video.html"><span>🎵 Извлечь звук из видео</span><span>→</span></a>
+      <a href="uskorit-audio.html"><span>⏩ Ускорить аудио</span><span>→</span></a>
+    </nav>
+  </header>
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-eyebrow">🎬 Стоп-кадр без полосы прокрутки</div>
+        <h1>Сохранить кадр из видео <span class="text-gradient">в PNG / JPG</span></h1>
+        <p>Перемотайте ролик на нужную секунду и вытащите чистую картинку в оригинальном разрешении — отлично подходит для обложек и превью.</p>
+      </section>
+      <section class="workspace">
+        <div class="workspace-grid">
+          <aside class="controls-panel">
+            <h3 class="controls-title">Настройки снимка</h3>
+            <div class="field">
+              <label for="frameFormat">Формат картинки</label>
+              <select id="frameFormat" class="select">
+                <option value="image/png">PNG (максимальное качество)</option>
+                <option value="image/jpeg">JPG (лёгкий файл)</option>
+                <option value="image/webp">WebP (для сайта)</option>
+              </select>
+            </div>
+            <button type="button" id="captureBtn" class="btn btn-primary btn-block" disabled>📸 Сохранить текущий кадр</button>
+          </aside>
+          <div class="workspace-main">
+            <div id="dropzone" class="dropzone" role="button" tabindex="0">
+              <div class="dropzone-icon" aria-hidden="true">🎬</div>
+              <p class="dropzone-title">Выберите видеофайл (MP4, WebM, MOV)</p>
+              <p class="dropzone-sub">Видео открывается локально и не загружается в интернет</p>
+              <span class="dropzone-cta">Выбрать видео</span>
+              <input type="file" id="fileInput" accept="video/*" hidden>
+            </div>
+            <div id="statusBanner" class="status-banner" role="status"></div>
+            <div id="mediaPreview" class="preview-box hidden"></div>
+            <div id="resultBox" class="preview-box hidden"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><img src="favicon.svg" alt="" width="24" height="24"><span>ФайлБокс</span></div>
+      <div class="footer-links">
+        <a href="index.html">Фото и PDF</a>
+        <a href="audio-cutter.html">Обрезка аудио</a>
+        <a href="zvuk-iz-video.html">Звук из видео</a>
+        <a href="uskorit-audio.html">Скорость звука</a>
+      </div>
+    </div>
+  </footer>
+  <script src="media.js"></script>
+</body>
+</html>

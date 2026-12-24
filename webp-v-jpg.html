@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Конвертер WebP в JPG онлайн бесплатно — без потери качества | ФайлБокс</title>
+  <meta name="description" content="Переведите картинки WebP в обычный JPG прямо в браузере. Пакетная конвертация нескольких файлов со скачиванием одним ZIP-архивом, без регистрации и серверов.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/webp-v-jpg.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Конвертер WebP в JPG онлайн — ФайлБокс">
+  <meta property="og:description" content="Мгновенная конвертация WebP в JPG без отправки файлов на сервер.">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    window.FILEBOX_PRESET = {
+      tool: "convert",
+      convertFormat: "image/jpeg",
+      convertQuality: 92,
+      convertBg: "#ffffff"
+    };
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="favicon.svg" alt="" class="brand-mark" width="36" height="36">
+        <span class="brand-word">Файл<span class="brand-accent">Бокс</span></span>
+      </a>
+      <nav class="header-nav">
+        <a href="index.html">Все инструменты</a>
+        <a href="szhatie-foto-gosuslugi.html">Госуслуги</a>
+        <a href="foto-wb-ozon.html">WB / Ozon</a>
+        <a href="skany-v-pdf.html">Сканы в PDF</a>
+        <a href="ochistka-exif.html">Очистка EXIF</a>
+      </nav>
+      <div class="header-right">
+        <span class="privacy-badge">🔄 Без сервера</span>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <nav id="mobileMenu" class="mobile-menu">
+      <a href="index.html"><span>🏠 Все инструменты</span><span>→</span></a>
+      <a href="png-v-jpg.html"><span>🖼️ PNG в JPG онлайн</span><span>→</span></a>
+      <a href="szhatie-foto-gosuslugi.html"><span>🪪 Сжать фото для Госуслуг</span><span>→</span></a>
+      <a href="pasport-na-liste-a4.html"><span>🧩 Паспорт на 1 лист A4</span><span>→</span></a>
+    </nav>
+  </header>
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-eyebrow">🔄 Быстрый конвертер форматов</div>
+        <h1>Конвертер <span class="text-gradient">WebP в JPG</span> онлайн</h1>
+        <p>Переводите скачанные из интернета картинки WebP в привычный JPG — сразу пачкой и без отправки файлов на чужой сервер.</p>
+      </section>
+      <div id="toolTabs" class="tool-tabs" role="tablist"></div>
+      <section class="workspace">
+        <div class="workspace-grid">
+          <aside id="controlsPanel" class="controls-panel"></aside>
+          <div class="workspace-main">
+            <div id="dropzone" class="dropzone" role="button" tabindex="0">
+              <div class="dropzone-icon" aria-hidden="true">🔄</div>
+              <p class="dropzone-title">Перетащите WebP-файлы сюда</p>
+              <p class="dropzone-sub">Можно загрузить сразу несколько изображений и скачать все ZIP-архивом</p>
+              <span class="dropzone-cta">Выбрать файлы</span>
+              <input type="file" id="fileInput" accept="image/*" multiple hidden>
+            </div>
+            <div id="statusBanner" class="status-banner" role="status"></div>
+            <div id="actionBar" class="action-bar hidden"></div>
+            <div id="combinedPreview" class="preview-box hidden"></div>
+            <div id="fileList" class="file-list"></div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <h2>Зачем переводить WebP в JPG</h2>
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3>Совместимость</h3>
+            <p>Некоторые сайты, редакторы, Word и госорганы не принимают WebP, но без проблем открывают обычный JPG.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Без потери резкости</h3>
+            <p>По умолчанию выставлено качество 92% — картинка визуально неотличима от исходника.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Обратная конвертация</h3>
+            <p>Нужно ускорить свой сайт? Просто поменяйте выходной формат слева на WebP.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><img src="favicon.svg" alt="" width="24" height="24"><span>ФайлБокс</span></div>
+      <div class="footer-links">
+        <a href="index.html">Все инструменты</a>
+        <a href="png-v-jpg.html">PNG в JPG</a>
+        <a href="szhatie-foto-200kb.html">До 200 КБ</a>
+        <a href="ochistka-exif.html">Очистка EXIF</a>
+      </div>
+    </div>
+  </footer>
+  <script src="pdf.js"></script>
+  <script src="zip.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

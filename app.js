@@ -42,6 +42,12 @@
       icon: "🧩",
       title: "Склеить / A4",
       sub: "Сканы на 1 лист"
+    },
+    {
+      id: "exif",
+      icon: "🧹",
+      title: "Очистка EXIF",
+      sub: "Удалить GPS и дату"
     }
   ];
 
@@ -98,7 +104,10 @@
       collageGap: Number.isFinite(defaultPreset.collageGap) ? defaultPreset.collageGap : 24,
       collageBg: defaultPreset.collageBg || "#ffffff",
       collageFormat: defaultPreset.collageFormat || "image/jpeg",
-      collageQuality: Number(defaultPreset.collageQuality) || 90
+      collageQuality: Number(defaultPreset.collageQuality) || 90,
+      // EXIF cleaner
+      exifFormat: defaultPreset.exifFormat || "image/jpeg",
+      exifQuality: Number(defaultPreset.exifQuality) || 95
     }
   };
 
@@ -589,6 +598,21 @@
             w = canvas.width;
             h = canvas.height;
             ext = extFromMime(s.wmFormat);
+          } else if (t === "exif") {
+            // Re-drawing onto Canvas strips ALL EXIF, GPS, camera model, and XMP metadata cleanly
+            const canvas = document.createElement("canvas");
+            canvas.width = item.width;
+            canvas.height = item.height;
+            const ctx = canvas.getContext("2d");
+            if (s.exifFormat === "image/jpeg") {
+              ctx.fillStyle = "#ffffff";
+              ctx.fillRect(0, 0, canvas.width, canvas.height);
+            }
+            ctx.drawImage(item.img, 0, 0);
+            blob = await canvasToBlob(canvas, s.exifFormat, s.exifQuality / 100);
+            w = canvas.width;
+            h = canvas.height;
+            ext = extFromMime(s.exifFormat);
           }
           item.resultBlob = blob;
           item.resultWidth = w;
@@ -895,6 +919,33 @@
           </div>
         </div>
       `;
+    } else if (t === "exif") {
+      html = `
+        <h3 class="controls-title">Удаление метаданных (EXIF)</h3>
+        <p style="font-size:0.84rem;color:var(--text-secondary);margin:0;">
+          Пересохранение полностью удаляет <strong>GPS-координаты</strong>, модель телефона, дату съёмки, серийный номер камеры и скрытые теги.
+        </p>
+        <div class="field">
+          <label for="exifFormat">Формат чистого файла</label>
+          <select id="exifFormat" class="select">
+            <option value="image/jpeg" ${s.exifFormat === "image/jpeg" ? "selected" : ""}>JPG (рекомендуется для фото)</option>
+            <option value="image/png" ${s.exifFormat === "image/png" ? "selected" : ""}>PNG (без потерь)</option>
+            <option value="image/webp" ${s.exifFormat === "image/webp" ? "selected" : ""}>WebP (лёгкий)</option>
+          </select>
+        </div>
+        ${
+          s.exifFormat !== "image/png"
+            ? `
+        <div class="field">
+          <div class="field-row">
+            <label for="exifQuality">Качество</label>
+            <span class="field-value" id="exifQualityVal">${s.exifQuality}%</span>
+          </div>
+          <input type="range" id="exifQuality" class="range" min="70" max="100" value="${s.exifQuality}">
+        </div>`
+            : ""
+        }
+      `;
     }
 
     const actionText =
@@ -908,6 +959,8 @@
         ? "Конвертировать"
         : t === "resize"
         ? "Изменить размер"
+        : t === "exif"
+        ? "Очистить метаданные"
         : "Наложить знак";
 
     html += `
@@ -966,6 +1019,9 @@
     bindInput("collageGap", "collageGap", true, "collageGapVal", " px");
     bindInput("collageFormat", "collageFormat");
     bindInput("collageBg", "collageBg");
+
+    bindInput("exifFormat", "exifFormat", false, null, "", true);
+    bindInput("exifQuality", "exifQuality", true, "exifQualityVal", "%");
 
     el.querySelectorAll("[data-target-kb]").forEach((chip) => {
       chip.addEventListener("click", () => {

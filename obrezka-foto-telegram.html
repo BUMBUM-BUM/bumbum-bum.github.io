@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Размер фото для Telegram, VK и YouTube онлайн — обрезка 1:1 и 16:9 | ФайлБокс</title>
+  <meta name="description" content="Бесплатно обрежьте и подгоните картинки под нужный размер для Telegram, ВКонтакте и превью YouTube (1080×1080, 1280×720, 1920×1080). Пакетно, без водяных знаков.">
+  <link rel="canonical" href="https://bumbum-bum.github.io/obrezka-foto-telegram.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Размер фото для Telegram, VK и YouTube — ФайлБокс">
+  <meta property="og:description" content="Пакетная обрезка и подгонка изображений под соцсети и каналы.">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    window.FILEBOX_PRESET = {
+      tool: "resize",
+      resizeWidth: 1080,
+      resizeHeight: 1080,
+      resizeMode: "cover",
+      resizeFormat: "image/jpeg",
+      resizeQuality: 92,
+      resizeBg: "#ffffff"
+    };
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="favicon.svg" alt="" class="brand-mark" width="36" height="36">
+        <span class="brand-word">Файл<span class="brand-accent">Бокс</span></span>
+      </a>
+      <nav class="header-nav">
+        <a href="index.html">Все инструменты</a>
+        <a href="foto-wb-ozon.html">WB / Ozon</a>
+        <a href="avito-watermark.html">Для Авито</a>
+        <a href="webp-v-jpg.html">WebP в JPG</a>
+      </nav>
+      <div class="header-right">
+        <span class="privacy-badge">📐 Для соцсетей</span>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <nav id="mobileMenu" class="mobile-menu">
+      <a href="index.html"><span>🏠 Все инструменты</span><span>→</span></a>
+      <a href="foto-wb-ozon.html"><span>🛍️ Размер фото WB / Ozon</span><span>→</span></a>
+      <a href="avito-watermark.html"><span>🛡️ Водяной знак для Авито</span><span>→</span></a>
+      <a href="szhatie-foto-200kb.html"><span>🗜️ Сжать фото до 200 КБ</span><span>→</span></a>
+    </nav>
+  </header>
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-eyebrow">📐 Пресеты для постов, аватарок и обложек</div>
+        <h1>Размер фото для <span class="text-gradient">Telegram, VK и YouTube</span></h1>
+        <p>Выберите готовый пресет слева — квадрат 1080×1080, превью YouTube 1280×720 или Full HD 1920×1080 — и обработайте всю пачку фото за секунду.</p>
+      </section>
+      <div id="toolTabs" class="tool-tabs" role="tablist"></div>
+      <section class="workspace">
+        <div class="workspace-grid">
+          <aside id="controlsPanel" class="controls-panel"></aside>
+          <div class="workspace-main">
+            <div id="dropzone" class="dropzone" role="button" tabindex="0">
+              <div class="dropzone-icon" aria-hidden="true">📐</div>
+              <p class="dropzone-title">Перетащите фото или вставьте скриншот (Ctrl+V)</p>
+              <p class="dropzone-sub">Поддерживается пакетная обработка с выгрузкой в ZIP</p>
+              <span class="dropzone-cta">Выбрать файлы</span>
+              <input type="file" id="fileInput" accept="image/*" multiple hidden>
+            </div>
+            <div id="statusBanner" class="status-banner" role="status"></div>
+            <div id="actionBar" class="action-bar hidden"></div>
+            <div id="combinedPreview" class="preview-box hidden"></div>
+            <div id="fileList" class="file-list"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><img src="favicon.svg" alt="" width="24" height="24"><span>ФайлБокс</span></div>
+      <div class="footer-links">
+        <a href="index.html">Все инструменты</a>
+        <a href="foto-wb-ozon.html">WB / Ozon</a>
+        <a href="webp-v-jpg.html">WebP в JPG</a>
+        <a href="ochistka-exif.html">Очистка EXIF</a>
+      </div>
+    </div>
+  </footer>
+  <script src="pdf.js"></script>
+  <script src="zip.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
